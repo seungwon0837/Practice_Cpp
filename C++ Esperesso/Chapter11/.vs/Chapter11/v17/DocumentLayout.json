@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B015016-A902-4F0E-897E-79D0082A61A0}|Chapter11\\Chapter11.vcxproj|C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter11\\Chapter11\\new_pizza.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2B015016-A902-4F0E-897E-79D0082A61A0}|Chapter11\\Chapter11.vcxproj|solutionrelative:Chapter11\\new_pizza.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "new_pizza.cpp",
+              "DocumentMoniker": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter11\\Chapter11\\new_pizza.cpp",
+              "RelativeDocumentMoniker": "Chapter11\\new_pizza.cpp",
+              "ToolTip": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter11\\Chapter11\\new_pizza.cpp",
+              "RelativeToolTip": "Chapter11\\new_pizza.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-09-06T09:06:18.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
