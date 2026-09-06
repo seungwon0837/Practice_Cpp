@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1F2DF46A-AC2C-44D2-A1D6-4C4FC4086B73}|Chapter10\\Chapter10.vcxproj|C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{1F2DF46A-AC2C-44D2-A1D6-4C4FC4086B73}|Chapter10\\Chapter10.vcxproj|solutionrelative:Chapter10\\array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F2DF46A-AC2C-44D2-A1D6-4C4FC4086B73}|Chapter10\\Chapter10.vcxproj|C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\vector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{1F2DF46A-AC2C-44D2-A1D6-4C4FC4086B73}|Chapter10\\Chapter10.vcxproj|solutionrelative:Chapter10\\vector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{1F2DF46A-AC2C-44D2-A1D6-4C4FC4086B73}|Chapter10\\Chapter10.vcxproj|C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\smartp1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F2DF46A-AC2C-44D2-A1D6-4C4FC4086B73}|Chapter10\\Chapter10.vcxproj|solutionrelative:Chapter10\\smartp1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1F2DF46A-AC2C-44D2-A1D6-4C4FC4086B73}|Chapter10\\Chapter10.vcxproj|C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\dynamic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -27,32 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "array.cpp",
-              "DocumentMoniker": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\array.cpp",
-              "RelativeDocumentMoniker": "Chapter10\\array.cpp",
-              "ToolTip": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\array.cpp",
-              "RelativeToolTip": "Chapter10\\array.cpp",
-              "ViewState": "AgIAAAwAAAAAAAAAAAA0wCMAAAAAAAAAAAAAAA==",
+              "Title": "smartp1.cpp",
+              "DocumentMoniker": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\smartp1.cpp",
+              "RelativeDocumentMoniker": "Chapter10\\smartp1.cpp",
+              "ToolTip": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\smartp1.cpp",
+              "RelativeToolTip": "Chapter10\\smartp1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-09-05T14:35:10.941Z",
+              "WhenOpened": "2026-09-06T06:32:29.074Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "vector.cpp",
-              "DocumentMoniker": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\vector.cpp",
-              "RelativeDocumentMoniker": "Chapter10\\vector.cpp",
-              "ToolTip": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\vector.cpp",
-              "RelativeToolTip": "Chapter10\\vector.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-09-05T14:24:32.115Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "dynamic.cpp",
               "DocumentMoniker": "C:\\Users\\\uC774\uC2B9\uC6D0\\Documents\\GitHub\\Practice_Cpp\\C\u002B\u002B Esperesso\\Chapter10\\Chapter10\\dynamic.cpp",
               "RelativeDocumentMoniker": "Chapter10\\dynamic.cpp",
